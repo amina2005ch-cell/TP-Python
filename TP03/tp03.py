@@ -1,3 +1,5 @@
+# Binome : Chaghoub Amina et Guerniche Nour El Houda
+
 from Bio import Phylo
 import matplotlib.pyplot as plt
 import sys

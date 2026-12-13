@@ -1,1 +1,27 @@
-                                    _______ Humanrn                     ______________|rn                    |              |__________ Chimpanzeern  __________________|rn |                  |           __________________ Gorillarn |                  |__________|rn |                             |______________________ Orangutanrn |rn |                                  ______________ Mousern |                      ___________|rn_|                     |           |__________________ Ratrn |_____________________|rn |                     |                ______________________ Rabbitrn |                     |_______________|rn |                                     |__________________________ Dogrn |rn |               __________________ Catrn |______________|rn                |_____________________________ CowrnrnOrganisms: ['Human', 'Chimpanzee', 'Gorilla', 'Orangutan', 'Mouse', 'Rat', 'Rabbit', 'Dog', 'Cat', 'Cow']rnNumber of organisms: 10rnNumber of internal nodes: 8rnNumber of branches: 17rnEvolutionary distance: 0.5rnCommon ancestor: CladernBranch length: 0.4
+                                    _______ Human
+                     ______________|
+                    |              |__________ Chimpanzee
+  __________________|
+ |                  |           __________________ Gorilla
+ |                  |__________|
+ |                             |______________________ Orangutan
+ |
+ |                                  ______________ Mouse
+ |                      ___________|
+_|                     |           |__________________ Rat
+ |_____________________|
+ |                     |                ______________________ Rabbit
+ |                     |_______________|
+ |                                     |__________________________ Dog
+ |
+ |               __________________ Cat
+ |______________|
+                |_____________________________ Cow
+
+Organisms: ['Human', 'Chimpanzee', 'Gorilla', 'Orangutan', 'Mouse', 'Rat', 'Rabbit', 'Dog', 'Cat', 'Cow']
+Number of organisms: 10
+Number of internal nodes: 8
+Number of branches: 17
+Evolutionary distance: 0.5
+Common ancestor: Clade
+Branch length: 0.4
