@@ -1,0 +1,27 @@
+﻿                                    _______ Human
+                     ______________|
+                    |              |__________ Chimpanzee
+  __________________|
+ |                  |           __________________ Gorilla
+ |                  |__________|
+ |                             |______________________ Orangutan
+ |
+ |                                  ______________ Mouse
+ |                      ___________|
+_|                     |           |__________________ Rat
+ |_____________________|
+ |                     |                ______________________ Rabbit
+ |                     |_______________|
+ |                                     |__________________________ Dog
+ |
+ |               __________________ Cat
+ |______________|
+                |_____________________________ Cow
+
+Organisms: ['Human', 'Chimpanzee', 'Gorilla', 'Orangutan', 'Mouse', 'Rat', 'Rabbit', 'Dog', 'Cat', 'Cow']
+Number of organisms: 10
+Number of internal nodes: 8
+Number of branches: 17
+Evolutionary distance: 0.5
+Common ancestor: Clade
+Branch length: 0.4

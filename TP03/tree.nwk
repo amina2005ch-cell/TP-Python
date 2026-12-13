@@ -1,0 +1,5 @@
+(((Human:0.2,Chimpanzee:0.3):0.4,
+(Gorilla:0.5,Orangutan:0.6):0.3):0.5,
+((Mouse:0.4,Rat:0.5):0.3,
+(Rabbit:0.6,Dog:0.7):0.4):0.6,
+(Cat:0.5,Cow:0.8):0.4);
